@@ -1,28 +1,64 @@
-*{
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html,body{
-    height: 100%;
-    width: 100%;
+body {
+    background-color: #070707;
+    color: #f4f1ea;
+    overflow-x: hidden;
 }
 
-body{
-    background-color: black;
-    color: white;
-
-}
-
-.page{
+.page {
     height: 100vh;
     width: 100%;
-    
 }
 
-.box{
-    height: 300px;
-    width: 300px;
-    background-color: red;
+.page2 {
+    position: relative;
+    overflow: hidden;
+}
+
+.content {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.content h1 {
+    font-family: "Anton", Impact, sans-serif;
+    font-weight: 400;
+    font-size: 6vw;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.imageDiv {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    transform-origin: center;
+}
+
+/* dark fade so the name stays readable at the bottom */
+.imageDiv::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 60%, rgba(0, 0, 0, 0.85));
+}
+
+.imageDiv img {
+    display: block;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
 }
