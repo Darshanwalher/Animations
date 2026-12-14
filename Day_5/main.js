@@ -8,16 +8,18 @@ gsap.registerPlugin(SplitText);
 
 const split = new SplitText(".title h1",{
     type: "chars,words,lines",
+    wordsClass: 'titleWord',
+    charsClass: 'titleChar',
 });
 
 
 gsap.from(split.chars, {
     yPercent: 100,
     opacity: 0,
-    duration: 1,
+    duration: 1.2 ,
     ease: "expo.out",
     stagger: {
-        each: 0.09,
-        from: "start",
+        each: 0.04,
+        from: "end",
     },
 })

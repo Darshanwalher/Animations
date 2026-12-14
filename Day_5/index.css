@@ -25,4 +25,13 @@ body{
     color: white;
     text-transform: uppercase;
     letter-spacing: 1rem;
+    line-height: 1;
+}
+
+.titleWord{
+    overflow: hidden;
+}
+
+.titleChar{
+    overflow: hidden;
 }
